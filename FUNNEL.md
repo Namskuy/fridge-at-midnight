@@ -37,3 +37,27 @@ turned not stock, originality, funnel integrity). Antigravity
 tested once by parent: 429 RESOURCE_EXHAUSTED, reset ~88h; no
 Antigravity verdict exists or is claimed. Judged against brief,
 WINNER-PATTERNS L1-L5, and winner texts.
+
+## V2 — tier-check 2026-12-19 01:15 WIB
+
+V1 finished R1 rank 410/4516 (score 628.424), outside top-5 reward.
+Diagnosis: 167 chars, four list-like beats, the rebuilt smaller
+lasagne is physically fuzzy, and 'plenty for tomorrow' is a soft
+payoff that does not land as the last word. Antigravity retested
+once this run: 429, reset ~70h52m — no Antigravity verdict; judging
+is mine vs brief + WINNER-PATTERNS, recorded honestly.
+
+V2 funnel (30 candidates, control included) selected one drawable
+image: magnets spelling AGAIN since June, Sara's cheesecake eaten
+facing the wall at 12:17, then SORRY added in magnets underneath —
+the warning stays up, the confession stacks below it. An earlier
+draft rearranged the same magnets into SORRY; an independent
+Verifier caught that AGAIN cannot anagram to SORRY, the line was
+fixed to added magnets, and the fixed variant passed re-verification
+pairwise vs the v1 control (shorter, confession payoff in the last
+word, morning consequence when Sara reads it).
+
+Selected v2 (150 chars, one sentence):
+At 12:17 I opened the fridge under magnets spelling 'AGAIN' since
+June, ate Sara's cheesecake facing the wall, then added magnets
+underneath: 'SORRY'.
