@@ -14,6 +14,9 @@ const sentenceEnds = ENTRY.match(/[.!?]/g) ?? [];
 if (sentenceEnds.length !== 1 || !ENTRY.endsWith(".")) {
   throw new Error("entry must be exactly one sentence");
 }
+if (ENTRY.includes("\n") || ENTRY !== ENTRY.trim()) {
+  throw new Error("entry must be one trimmed line");
+}
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
